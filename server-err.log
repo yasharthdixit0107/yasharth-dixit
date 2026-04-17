@@ -1,0 +1,44 @@
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:215 char:76
++ ... ainingAppointments = @($appointments | Where-Object { ([string]param(
++                                                                    ~~~~~
+Unexpected token 'param' in expression or statement.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:215 char:76
++ ... ainingAppointments = @($appointments | Where-Object { ([string]param(
++                                                                    ~
+Missing closing ')' in expression.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:215 char:65
++ ...     $remainingAppointments = @($appointments | Where-Object { ([strin ...
++                                                                 ~
+Missing closing '}' in statement block or type definition.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:96 char:9
++     try {
++         ~
+Missing closing '}' in statement block or type definition.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:481 char:33
++ .id).Trim() -ne $appointmentId })
++                                 ~
+The Try statement is missing its Catch or Finally block.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:93 char:17
++   while ($true) {
++                 ~
+Missing closing '}' in statement block or type definition.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:92 char:5
++ try {
++     ~
+Missing closing '}' in statement block or type definition.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:481 char:33
++ .id).Trim() -ne $appointmentId })
++                                 ~
+Unexpected token ')' in expression or statement.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:497 char:7
++       }
++       ~
+Unexpected token '}' in expression or statement.
+At C:\Users\Asus\OneDrive\Desktop\yasharth dixit\server.ps1:513 char:5
++     }
++     ~
+Unexpected token '}' in expression or statement.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
